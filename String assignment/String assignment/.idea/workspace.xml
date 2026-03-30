@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fba612be-a732-4823-8945-646f69fe3e3d" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="SimpleSourceFile" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="3AsUfQjVS8ULI2FlnMNCodBoMGs" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.ArrayIndex.executor": "Run",
+    "Application.ArrayToString.executor": "Run",
+    "Application.BodyMassIndex.executor": "Run",
+    "Application.CompareTwoString.executor": "Run",
+    "Application.IllegalArgumentDemo.executor": "Run",
+    "Application.IllegalArgumentException.executor": "Run",
+    "Application.LengthOfString.executor": "Run",
+    "Application.NumberFormat.executor": "Run",
+    "Application.OutOfBoundException.executor": "Run",
+    "Application.OutOfBounds.executor": "Run",
+    "Application.SplitTextToWords.executor": "Run",
+    "Application.String2DArrayDemo.executor": "Run",
+    "Application.StringToArray.executor": "Run",
+    "Application.SubStringCompare.executor": "Run",
+    "Application.UniqueCharacters.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "kotlin-language-version-configured": "true",
+    "onboarding.tips.debug.path": "C:/Users/Muskan/IdeaProjects/String assignment/src/Main.java",
+    "settings.editor.selected.configurable": "editor.preferences.fonts.default"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.gla.level2" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.UniqueCharacters">
+    <configuration name="BodyMassIndex" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.gla.level3.BodyMassIndex" />
+      <module name="String assignment" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.gla.level3.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LengthOfString" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.gla.level2.LengthOfString" />
+      <module name="String assignment" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.gla.level2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SplitTextToWords" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.gla.level2.SplitTextToWords" />
+      <module name="String assignment" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.gla.level2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="String2DArrayDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.gla.level2.String2DArrayDemo" />
+      <module name="String assignment" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.gla.level2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UniqueCharacters" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.gla.level3.UniqueCharacters" />
+      <module name="String assignment" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.gla.level3.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.UniqueCharacters" />
+        <item itemvalue="Application.BodyMassIndex" />
+        <item itemvalue="Application.String2DArrayDemo" />
+        <item itemvalue="Application.SplitTextToWords" />
+        <item itemvalue="Application.LengthOfString" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.30387.90" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fba612be-a732-4823-8945-646f69fe3e3d" name="Changes" comment="" />
+      <created>1773380877250</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1773380877250</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/com/gla/level2/LengthOfString.java</url>
+          <line>4</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
